@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#7CA984"
+    tools:context=".circle">
+
+    <TextView
+        android:id="@+id/tv_circ_radius_input"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Radius"
+        android:textColor="#3B5640"
+        android:textSize="20sp"
+        app:layout_constraintBottom_toTopOf="@+id/et_circ_radius"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tv_circ_formula_perimeterCircle"
+        app:layout_constraintVertical_bias="0.616" />
+
+    <TextView
+        android:id="@+id/tv_circ_areaPerimeterCircle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="area = pieR^2 circumfrence = pieD"
+        android:textColor="#3B5640"
+        android:textSize="20sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.495"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.933" />
+
+    <TextView
+        android:id="@+id/tv_circ_formula_perimeterCircle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Circumfrence of a circle = 2*π*r."
+        android:textAlignment="center"
+        android:textColor="#3B5640"
+        android:textSize="20sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.491"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.578" />
+
+    <TextView
+        android:id="@+id/tv_circ_formula_areaCircle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Area of circle = π*r²."
+        android:textColor="#3B5640"
+        android:textSize="20sp"
+        app:layout_constraintBottom_toTopOf="@+id/tv_circ_formula_perimeterCircle"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.497"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.926" />
+
+    <EditText
+        android:id="@+id/et_circ_radius"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="29dp"
+        android:ems="10"
+        android:inputType="numberDecimal"
+        android:textColor="#3B5640"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.412"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.827" />
+
+    <TextView
+        android:id="@+id/tv_circ_description"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Select shape to calculate area and perimeter."
+        android:textAlignment="center"
+        android:textColor="#3B5640"
+        android:textSize="24sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.181" />
+
+    <TextView
+        android:id="@+id/tv_circ_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Shape Area and Perimeter Calculator"
+        android:textAlignment="center"
+        android:textColor="#3B5640"
+        android:textSize="34sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.024" />
+
+    <Spinner
+        android:id="@+id/sp_circ_shapes"
+        android:layout_width="285dp"
+        android:layout_height="26dp"
+        app:layout_constraintBottom_toTopOf="@+id/tv_circ_formula_areaCircle"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tv_circ_description"
+        app:layout_constraintVertical_bias="0.377" />
+</androidx.constraintlayout.widget.ConstraintLayout>
